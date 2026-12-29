@@ -8,18 +8,32 @@ Description: Core python operators.
 #   Concatenation and repetition
 # At strings, "+" do concatenation (gather characters). "*" do repetition (("ha" * 3) -> "hahaha"))
 
-#   Variables to calculate
+
+# Variables to calculate
 x = 2
 y = 3
 
-#   Arithmetic Operatiors
-Addition =        x + y
-Subtraction =     y - x
-Multiplication =  x * y
-Division =        x / y
-Int_Division =    x // y
-Modulo =          x % y
-Exponentiation =  x ** y
+#   Arithmetic Operaitors
+Addition =        x + y     # 2 + 3 = 5
+Subtraction =     y - x     # 3 - 2 = 1
+Multiplication =  x * y     # 2 * 3 = 6
+Division =        x / y     # 2 / 3 = 0.6666...
+Int_Division =    x // y    # 2 // 3 = 0
+Modulo =          x % y     # 2 % 3 = 2
+Exponentiation =  x ** y    # 2 ** 3 = 8
+
+#   Assignment Operators
+# 
+
+
+#   Comparison/Relationals Operators
+#       == Equal
+#       != Not equal
+#       > Greater than
+#       < Less than
+#       >= Greater than or equal to
+#       < Less than or equal to
+
 
 print(Addition)
 print(Subtraction)
