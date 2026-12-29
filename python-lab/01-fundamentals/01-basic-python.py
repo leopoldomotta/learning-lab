@@ -4,7 +4,8 @@ Author: Leopoldo Motta
 Date: 2026-12-29
 Description: Basics about variables, strings, data types and methods to manipulate data.
 '''
-# Note: I already studed pyhton before, this initial python docs are a refresh.
+# Note: I already studied pyhton before, this initial python docs are a refresher.
+# Advice: Some mistakes may slip in, consult official python documentation when in doubt.
 
 #   The classic first code
 print("Hello, world!") #Output: Hello, world!
