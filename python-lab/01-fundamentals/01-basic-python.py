@@ -1,8 +1,10 @@
 '''
-Topic: Basic Python
+Topic: Basics Python
 Author: Leopoldo Motta
 Date: 2026-12-29
+Description: Basics about variables, strings, data types and methods to manipulate data.
 '''
+# Note: I already studed pyhton before, this initial python docs are a refresh.
 
 #   The classic first code
 print("Hello, world!")
@@ -22,8 +24,8 @@ var_integer = (str(12)) #now this number is a string
 print(f"Take a look: {var_string}.")
 
 # Is possible to define data with an input
-#name = input("What is your name?\nAnswer: ")
-#print(f"Nice to meet you, {name}!")
+name = input("What is your name?\nAnswer: ")
+print(f"Nice to meet you, {name}!")
 
 
 #   Some Methods to strings
