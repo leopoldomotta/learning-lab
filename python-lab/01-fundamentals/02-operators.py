@@ -23,7 +23,10 @@ Modulo =          x % y     # 2 % 3 = 2
 Exponentiation =  x ** y    # 2 ** 3 = 8
 
 #   Assignment Operators
-# 
+# The equal sign (=) means different at Python. Imagine a sign defining what is on left side to right side.
+# variable = "value"
+# viable <- "value"
+ 
 
 
 #   Comparison/Relationals Operators
