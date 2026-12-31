@@ -43,4 +43,8 @@ if 2 < 5 < 6: #"and" is working here
 
 
 #   For Loops
-#
+# Runs a block once to each in an interable(list, string, range, dictionary...)
+
+word = "pneumoultramicroscopicossilicovulcanoconiosis"
+for letter in word:
+    print(letter)
