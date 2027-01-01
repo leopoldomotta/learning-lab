@@ -48,3 +48,16 @@ if 2 < 5 < 6: #"and" is working here
 word = "pneumoultramicroscopicossilicovulcanoconiosis"
 for letter in word:
     print(letter)
+
+# To run a for loop on an integer sequency to count through, you can use range(start, stop, step)
+# "in" inside a "for" binds each count to the loop variable
+
+for i in range(1, 5):
+    print(i)
+
+
+#   While loops
+# "while" repeats a loop while a co dition is True
+
+while True:
+    print("This message will show up for eternity.")
