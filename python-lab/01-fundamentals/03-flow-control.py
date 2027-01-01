@@ -57,7 +57,7 @@ for i in range(1, 5):
 
 
 #   While loops
-# "while" repeats a loop while a co dition is True
+# "while" repeats a loop while a condition is True
 
 while True:
     print("This message will show up for eternity.")
