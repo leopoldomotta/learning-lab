@@ -50,14 +50,27 @@ for letter in word:
     print(letter)
 
 # To run a for loop on an integer sequency to count through, you can use range(start, stop, step)
-# "in" inside a "for" binds each count to the loop variable
 
-for i in range(1, 5):
+for i in range(1, 5): # "in" inside a "for" binds each count to the loop variable
     print(i)
 
+# You can use an "else" to in case your "for" has no "break" interruption, executes the "else"
+
+for i in range (1, 5):
+    print(i)
+    if i > 3:
+        print("done and interrupted")
+        break # if you comment this break, that else will active on the final
+else:
+    print("done without interruptions")
 
 #   While loops
 # "while" repeats a loop while a condition is True
 
 while True:
     print("This message will show up for eternity.")
+
+number = 0
+while number < 10:
+    number += 1
+    print(number)
