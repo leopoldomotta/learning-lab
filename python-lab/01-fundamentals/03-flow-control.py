@@ -43,4 +43,5 @@ if 2 < 5 < 6: #"and" is working here
 
 
 #   For Loops
-#
+for number in range(5):
+    print(number)

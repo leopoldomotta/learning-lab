@@ -34,7 +34,8 @@ Exponentiation =  x ** y    # 2 ** 3 = 8
 #       //=
 #       %=
 #       **=
- 
+## remember to insert examples
+
 
 #   Comparison/Relationals Operators
 #       == Equal
@@ -43,3 +44,4 @@ Exponentiation =  x ** y    # 2 ** 3 = 8
 #       < Less than
 #       >= Greater than or equal to
 #       < Less than or equal to
+## insert examples as well
