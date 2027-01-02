@@ -42,6 +42,14 @@ if 2 < 5 < 6: #"and" is working here
     print("5 is greater than 2 *and* less than 6")
 
 
+#   Ternary Operator
+# Basically a one line conditional that returns a value
+age = 21
+
+status = "adult" if age >= 18 else "minor"
+#     value if true             value if false
+
+
 #   For Loops
 # Runs a block once to each in an interable(list, string, range, dictionary...)
 
@@ -66,9 +74,6 @@ else:
 
 #   While loops
 # "while" repeats a loop while a condition is True
-
-while True:
-    print("This message will show up for eternity.")
 
 number = 0
 while number < 10:
